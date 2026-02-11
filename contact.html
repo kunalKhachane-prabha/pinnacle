@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="shortcut icon" href="./images/Pinnacle_logo_bgremoved.png">
+    <link rel="stylesheet" href="./CSS/contact.css">
+    <link rel="stylesheet" media="Screen and (max-width:1017px)" href="./CSS/contact_responsive.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <style>
+        ::-webkit-scrollbar {
+        width: 10px;
+    }
+    
+    @layer utilities{
+        .paused {
+            animation-play-state: paused;
+          }
+        @vartients responsive{
+            .no-scrollbar::-webkit-scrollbar {
+                display: none;
+            }
+        }
+     }
+    /* Track */
+    ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+    }
+     
+    /* Handle */
+    ::-webkit-scrollbar-thumb {
+        background: aqua;
+        border-radius: 5px;
+    }
+    </style>
+</head>
+<body>
+    <nav id="nav-bar">
+        <div id="logo-container">
+            <img src="./images/Pinnacle_logo_bgremoved.png" alt="Pinnacle Technologies">
+        </div>
+        <input type="checkbox" id="menu-bar">
+        <label for="menu-bar"><ion-icon name="menu-outline"></ion-icon></label>
+        <div id="list-container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+  
+    
+    <section id="mainHeadingContainer">
+
+        <div class="InnerHeadingContainer">
+            <h1>LET'S DISCUSS</h1>
+            <h2>Feeling lost? Let us guide you! Explore our website to discover how we can assist you, and don't hesitate to reach out if you need any assistance or have questions.</h2>
+        </div>
+    </section>
+    
+    <section id="formImageContainer" data-aos="fade-down">
+        <div class="imageContainer">
+            <img src="./images/contact_gif_2.gif" alt="">
+        </div>
+        <div class="formContainer">
+            <h1>Contact Us</h1>
+            <form action="/submit-form" method="post" id="formContainer" class="myform" name="myform" onsubmit="return validateForm()">
+                <input type="text" name="name" id="name" placeholder="Enter your name">
+                <input type="email" name="email" id="email" placeholder="Enter your email">
+                <input type="text" name="phone" id="phone" placeholder="Enter Contact number">
+                <textarea name="query" id="query" cols="30" rows="10" placeholder="Enter your Query"></textarea>
+                <button type="submit">submit</button>
+            </form>
+        </div>
+    </section>
+
+
+    <section id="mapContainer" data-aos="fade-up">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15049.06813806985!2d73.31693023883464!3d19.444050393432406!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7847c28d4aea7%3A0xd83c3db6aa488001!2sKalambhe%2C%20Maharashtra%20421601!5e0!3m2!1sen!2sin!4v1714612952802!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <div id="Quick-link" data-aos="fade-up">
+        <div id="logolist">
+            <img src="./images/Pinnacle_logo_bgremoved.png" alt="">
+            <ul>
+                <li><a><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                <li><a><ion-icon name="logo-instagram"></ion-icon></a></li>
+            </ul>
+        </div>
+        <div id="short-expl">
+            <h1>Get in touch with us for your Business plans</h1>
+            <p>Let's turn your business plans into reality. Reach out to us today and discover how our expertise can propel your vision forward.</p>
+        </div>
+        <div id="quick-link-list">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="wpbtn">
+        <a href="https://wa.me/+918956750139"><ion-icon name="logo-whatsapp"></ion-icon></a>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2025 Pinnacle Technologies</p>
+    </footer>
+
+    
+    <!--aos javascript effect-->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 250,
+            duration: 1000
+        });
+    </script>
+
+
+
+
+
+
+<script>
+//     function validateForm() {
+//     var name = document.getElementById('name');
+//     var email = document.getElementById('email');
+//     var phone = document.getElementById('phone');
+
+//     if (name.value.trim() === '') {
+//         alert('Name is required');
+//         name.focus();
+//         return false;
+//     }
+
+//     if (!validateEmail(email.value)) {
+//         alert('Invalid email address');
+//         email.focus();
+//         return false;
+//     }
+
+//     if (phone.value.trim() === '' || phone.value.length < 10) {
+//         alert('Phone number is required and must be at least 10 digits long');
+//         phone.focus();
+//         return false;
+//     }
+
+//     return true;
+
+//     event.preventDefault();
+//     fetch('http://localhost:3000/submit-form', {
+//     method: 'POST',
+//     body: new FormData(document.getElementById('formContainer')),
+//   })
+//   .then(response => {
+//     // Handle the response here
+//   })
+//   .catch(error => {
+//     // Handle any errors here
+//   });
+
+//   // Return false to prevent the form from being submitted the traditional way
+//   return false;
+// }
+
+// function validateEmail(email) {
+//     var re = /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+//     return re.test(String(email).toLowerCase());
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Form Validation JS with Backend Connection and CORS Fix
+
+async function validateForm(event) {
+    event.preventDefault(); // Prevent form submission
+
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let phone = document.getElementById("phone").value.trim();
+    let query = document.getElementById("query").value.trim();
+
+    // Name Validation
+    if (name === "") {
+        alert("Please enter your name");
+        return false;
+    }
+
+    // Email Validation (Basic Regex)
+    let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (email === "" || !emailPattern.test(email)) {
+        alert("Please enter a valid email");
+        return false;
+    }
+
+    // Phone Validation (10 digits only)
+    let phonePattern = /^[0-9]{10}$/;
+    if (phone === "" || !phonePattern.test(phone)) {
+        alert("Please enter a valid 10-digit phone number");
+        return false;
+    }
+
+    // Query Validation
+    if (query === "") {
+        alert("Please enter your query");
+        return false;
+    }
+
+    // If all validations pass
+    // let formData = new FormData(document.getElementById("formContainer"));
+    let formData = new URLSearchParams();
+    formData.append("name", name);
+    formData.append("email", email);
+    formData.append("phone", phone);
+    formData.append("query", query);
+
+    try {
+        let response = await fetch("http://localhost:3000/submit-form", { // Fixed Backend URL with Port
+            method: "POST",
+            body: formData.toString(),
+            headers: {
+                "Content-Type": "application/x-www-form-urlencoded",
+                "Accept": "application/json"
+            }
+        });
+
+        console.log(response.status);
+
+        if (response.ok) {
+            alert("Form Submitted Successfully!");
+            document.getElementById("formContainer").reset();
+        } else {
+            alert("Something went wrong, please try again.");
+        }
+    } catch (error) {
+        alert("Error connecting to the server.");
+        console.error(error);
+    }
+}
+
+// Attach Event Listener to Form
+document.getElementById("formContainer").onsubmit = validateForm;
+
+// Optional: Reset Form on Page Reload
+window.onload = function () {
+    document.getElementById("formContainer").reset();
+};
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu+Sans:ital,wght@0,100..800;1,100..800&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Ubuntu Sans", sans-serif;
+}
+/*Nav bar section*/
+#nav-bar{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(28, 26, 26);
+    box-shadow: 2px 3px 10px ;
+}
+#nav-bar #logo-container{
+    width: 300px;
+    height: auto;
+    display: grid;
+    place-items: center;
+}
+#nav-bar #logo-container img{
+    width: 130px;
+    height: 130px;
+}
+#nav-bar #list-container{
+    width: 40%;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#nav-bar #list-container ul{
+    display: flex;
+    list-style-type: none;
+}
+#nav-bar #list-container ul li a{
+    text-decoration: none;
+    color: rgb(222, 219, 219);
+    padding: 10px 20px;
+    font-size: 18px;
+    transition: .5s all;
+}
+#nav-bar #list-container ul li a:hover{
+    border-bottom: 1px solid gray;
+    color: aqua;
+}
+.headingundernav{
+    width: 100%;
+    height: auto;
+    padding: 50px 30px;
+}
+.headingundernav h1{
+    text-align: center;
+    font-size: 40px;
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+#menu-bar{
+    display: none;
+}
+#nav-bar label{
+    font-size: 30px;
+    color: #fff;
+    cursor: pointer;
+    display: none;
+}
+
+/*Contact and heading container section*/
+#formHeadingContainer{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 30px;
+}
+#formHeadingContainer .formInfoContainer{
+    width: 40%;
+    height: auto;   
+    display: block;
+}
+#formHeadingContainer .formInfoContainer h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+    padding: 10px 40px;
+    /*font-family: "Josefin Sans", sans-serif;*/
+}
+#formHeadingContainer .formInfoContainer .paraContainer{
+    width: auto;
+    height: auto;
+    display: block;
+    padding: 20px 40px;
+}
+#formHeadingContainer .formInfoContainer .paraContainer:hover{
+    box-shadow: 2px 5px 15px aliceblue , 2px 5px 25px aliceblue ,
+    2px 5px 25px aliceblue , 2px 5px 25px aliceblue ,2px 5px 25px aliceblue;
+    border-radius: 50px;
+}
+#formHeadingContainer .formInfoContainer .paraContainer h3 , p{
+    font-size: 20px;
+    padding-bottom: 10px;
+    font-family: "Josefin Sans", sans-serif;
+}
+#formHeadingContainer .formInfoContainer .paraContainer ion-icon{
+    padding-right: 7px;
+}
+
+.formContainer{
+    width: 40%;
+    height: auto;
+    padding: 10px;
+    display: grid;
+    place-items: center;
+    margin-top: 30px;
+    font-family: "Josefin Sans", sans-serif;
+}
+.formContainer h1{
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: black;
+}
+.formContainer form{
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+.formContainer form input , textarea{
+    width: 90%;
+    padding: 10px 20px;
+    margin: 10px 0px;
+    font-size: 18px;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid black;
+}
+.formContainer button{
+    font-size: 18px;
+    padding: 10px 25px;
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    outline: none;
+    
+    transition: .5s all;
+    margin-top: 20px;
+}
+.formContainer button:hover{
+    cursor: pointer;
+    letter-spacing: 1.5px;
+    background-color: aqua;
+    color: black;
+    box-shadow: 1px 2px 15px aqua , 1px 2px 25px aqua;
+}
+
+/*Map Container section*/
+#mapContainer{
+    width: 100%;
+    height: auto;
+    padding: 20px;
+}
+#mapContainer iframe{
+    width: 100%;
+    height: 80vh;
+    border-radius: 15px;
+}
+
+/*Quick link section*/
+#Quick-link{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    /* background-image: linear-gradient(to left, rgb(6, 245, 233) , rgba(12, 255, 158, 0.863)); */
+    background-color: black;
+}
+#Quick-link #logolist{
+    width: 30%;
+    height: auto;
+    display: grid;
+    place-items: center;
+}
+#Quick-link #logolist img{
+    width: 250px;
+    height: 250px;
+}
+#Quick-link #logolist ul{
+    list-style: none;
+    display: flex;
+}
+#Quick-link #logolist ul li a{
+    text-decoration: none;
+    font-size: 22px;
+    padding: 15px 20px;
+    cursor: pointer;    
+}
+#Quick-link #logolist ul li a ion-icon{
+    transition: .5s all;
+    color: white;
+}
+#Quick-link #logolist ul li a ion-icon:hover{
+    font-size: 26px;
+    transform: rotate(360deg);
+    color: blue;
+}
+#Quick-link #short-expl{
+    width: 30%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#Quick-link #short-expl h1{
+    font-size: 28px;
+    padding: 20px;
+    color: white;
+}
+#Quick-link #short-expl p{
+    font-size: 18px;
+    padding: 20px;
+    color: white;
+}
+#Quick-link #quick-link-list{
+    width: 30%;
+    height: auto;
+    display: grid;
+    place-items: center;
+}
+#Quick-link #quick-link-list ul{
+    list-style-type: none;
+    padding: 20px;
+}
+#Quick-link #quick-link-list ul li{
+    padding: 5px;
+}
+#Quick-link #quick-link-list ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.wpbtn{
+    position: fixed;
+    float: right;
+    bottom: 30px;
+    right: 20px;
+    padding: 10px;
+    border-radius: 50%;
+    height: 62px;
+   /* background-image: linear-gradient(to right , rgb(44, 243, 243) , rgb(15, 236, 185));*/
+   color: white;
+   background-color: green;
+   transition: .5s all;
+}
+.wpbtn:hover{
+    background-color: white;
+    color: black;
+}
+.wpbtn a{
+    text-decoration: none;
+    font-size: 40px;
+    transition: .3s all;
+    color: white;
+    border-radius: 50%;
+}
+.wpbtn a:hover{
+    color: black;
+}
+
+
+footer{
+    width: 100%;
+    height: 80px;
+    text-align: center;
+    font-size: 22px;
+    color: white;
+    display: grid;
+    place-items: center;
+    text-wrap: wrap;
+    /* background-image: linear-gradient(to left, rgb(6, 245, 233) , rgba(12, 255, 158, 0.863)); */
+    background-color: black;
+    border-top: 0.7px solid rgb(178, 178, 178);
+}

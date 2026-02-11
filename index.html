@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="./CSS/home.css">   
+    <link rel="stylesheet" media="Screen and (max-width:1017px)" href="./CSS/home_responsive.css">
+    <link rel="shortcut icon" href="./images/Pinnacle_logo_bgremoved.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <style>
+        ::-webkit-scrollbar {
+        width: 10px;
+    }
+    
+    @layer utilities{
+        .paused {
+            animation-play-state: paused;
+          }
+        @vartients responsive{
+            .no-scrollbar::-webkit-scrollbar {
+                display: none;
+            }
+        }
+     }
+    /* Track */
+    ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+    }
+     
+    /* Handle */
+    ::-webkit-scrollbar-thumb {
+        background: aqua;
+        border-radius: 5px;
+    }
+    </style>
+</head>
+<body>
+    <nav id="nav-bar">
+        <div id="logo-container">
+            <img src="./images/Pinnacle_logo_bgremoved.png" alt="Pinnacle Technologies">
+        </div>
+        <input type="checkbox" id="menu-bar">
+        <label for="menu-bar"><ion-icon name="menu-outline"></ion-icon></label>
+        <div id="list-container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        
+    </nav>
+
+
+    <section id="home-into">
+        <div id="HomeInto-content">
+            <h1>Pinnacle<br>Technologies</h1>
+            <p>At our core, we are catalysts for Digital Transformation across diverse industries, empowering partner companies to embrace the future with confidence. Our dynamic team, akin to superheroes, stands out for its unwavering commitment to problem-solving and an innovative engineering ethos. With finesse and agility, we unravel intricate technical puzzles, presenting novel solutions that propel our partners ahead. Central to our mission is an unwavering dedication to enhancing the end-user experience, ensuring that every solution we craft resonates seamlessly with their needs.</p>
+            <a href="about.html">Read More</a>
+        </div>
+        <div id="introPic-content">
+            <img src="./images/intro_gif.gif" alt="Pinnacle Technologies">
+        </div>
+    </section>
+
+    <section id="passion-container">
+        <div id="passion-content" data-aos="fade-down">
+            <h1>We have Passionate and Skilled team of Professionals</h1>
+            <p> We believe in sharing our success and experiences with our valued clients, providing guidance and support every step of the way. Whether you're a budding entrepreneur or a seasoned business owner, we're here to empower you with the tools and insights needed to thrive in today's dynamic market landscape.</p>
+        </div>
+        <div id="passionGif-content" data-aos="fade-down">
+            <img src="./images/intro_gif_2.gif" alt="Pinnacle Technologies">
+        </div>
+    </section>
+
+    <section id="grow">
+    <h1>How we expand your Business ?</h1>
+    <div id="grow-business">
+        <div class="grow-feature" data-aos="fade-up">
+            <span class="material-symbols-outlined">group</span>
+            <h1>Extended Team</h1>
+            <p>Empowering growth through expert collaboration and support.</p>
+            <a href="about.html">Read more</a>
+        </div>
+        <div class="grow-feature" data-aos="fade-up">
+            <span class="material-symbols-outlined">schedule</span>
+            <h1>Fixed Time</h1>
+            <p> Results delivered reliably and on time, every time.</p>
+            <a href="about.html">Read more</a>
+        </div>
+        <div class="grow-feature" data-aos="fade-up">
+            <span class="material-symbols-outlined">manage_accounts</span>
+            <h1>Extra Services</h1>
+            <p> Elevating your business with tailored additional solutions and support.</p>
+            <a href="about.html">Read more</a>
+        </div>
+        <div class="grow-feature" data-aos="fade-up">
+            <span class="material-symbols-outlined">groups</span>
+            <h1>Communication</h1>
+            <p>Seamless transparency ensures aligned success at every stage.</p>
+            <a href="about.html">Read more</a>
+        </div>
+    </div>
+    </section>
+
+    <section id="services">
+        <h1>What Pinnacle Technologies Offering you ?</h1>
+        <div id="services-container">
+            <div class="each-service" data-aos="fade-down">
+                <img src="./images/web_dev.png" alt="Web development">
+                <h1>Web Development</h1>
+                <p>Combining aesthetic appeal with robust functionality, our team meticulously crafts websites that not only look stunning but also perform seamlessly across desktop and mobile platforms. From intuitive navigation to responsive design, we ensure your online presence leaves a lasting impression</p>
+            </div>
+            <div class="each-service" data-aos="fade-down">
+                <img src="./images/UI_UX-removebg-preview.png" alt="UI/UX Design">
+                <h1>UI/UX design</h1>
+                <p>At the heart of our design philosophy lies a commitment to creating more than just visually appealing interfaces. We delve deep into user psychology to craft experiences that resonate on a profound level, fostering engagement, loyalty, and ultimately, driving conversions.</p>
+            </div>
+            <div class="each-service" data-aos="fade-down">
+                <img src="./images/mobileApp_dev-removebg-preview.png" alt="Mobile app development">
+                <h1>App development</h1>
+                <p>Empowering businesses with innovative mobile solutions. Our team is dedicated to developing cutting-edge mobile applications that not only meet your unique requirements but also resonate with your audience, ensuring optimal performance and user satisfaction across platforms.</p>
+            </div>
+        </div>
+        <a href="services.html">See more services</a>
+    </section>
+
+    <div id="more-info" data-aos="fade-up">
+        <div id="info-content">
+            <h1>What makes Us Different ?</h1>
+            <p>In the realm of software development, true value lies in solutions tailored to business needs. Crafting software entails navigating complexity with deep expertise. Our seasoned professionals ensure efficient project completion, delivering tangible value to businesses.</p>
+            <ul>
+                <li>Putting your needs at the forefront, always.</li>
+                <li>Crafting high-caliber products that exceed expectations.</li>
+                <li>Infusing every project with insights from thorough market research.</li>
+                <li>Leveraging the latest innovations to future-proof your projects.</li>
+                <li>Fostering synergy among our team members to deliver cohesive solutions.</li>
+                <li> Providing both technical expertise and ongoing maintenance to ensure sustained success.</li>
+            </ul>
+        </div>
+        <div id="info-gif">
+            <img src="./images/intro_gif.gif" alt="">
+        </div>
+    </div>
+
+    <div id="Quick-link" data-aos="fade-up">
+        <div id="logolist">
+            <img src="./images/Pinnacle_logo_bgremoved.png" alt="">
+            <ul>
+                <li><a><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                <li><a><ion-icon name="logo-instagram"></ion-icon></a></li>
+            </ul>
+        </div>
+        <div id="short-expl">
+            <h1>Get in touch with us for your Business plans</h1>
+            <p>Let's turn your business plans into reality. Reach out to us today and discover how our expertise can propel your vision forward.</p>
+        </div>
+        <div id="quick-link-list">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="wpbtn">
+        <a href="https://wa.me/+918956750139"><ion-icon name="logo-whatsapp"></ion-icon></a>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2025 Pinnacle Technologies</p>
+    </footer>
+
+    
+    <!--aos javascript effect-->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 250,
+            duration: 1000
+        });
+    </script>
+</body>
+</html>
